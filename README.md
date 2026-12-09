@@ -63,19 +63,17 @@
 
 <img src="./assets/h-05.svg" alt="05 Mis datos en GitHub" width="100%"/>
 
-<img src="./assets/img/dashboard.webp" alt="Dashboard holográfico" width="100%"/>
+<img src="./assets/generated/stats.svg" alt="Estadísticas de GitHub" width="49%"/>
+<img src="./assets/generated/langs.svg" alt="Lenguajes más usados" width="49%"/>
 
-<img src="https://raw.githubusercontent.com/frayderMM/frayderMM/output/stats.svg" alt="Estadísticas de GitHub" width="49%"/>
-<img src="https://raw.githubusercontent.com/frayderMM/frayderMM/output/langs.svg" alt="Lenguajes más usados" width="49%"/>
-
-<img src="https://raw.githubusercontent.com/frayderMM/frayderMM/output/activity.svg" alt="Contribuciones por semana y por día" width="100%"/>
+<img src="./assets/generated/activity.svg" alt="Contribuciones por semana y por día" width="100%"/>
 
 <img src="https://streak-stats.demolab.com?user=frayderMM&background=020617&border=1E3A8A&ring=3B82F6&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E0F2FE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=93C5FD&stroke=1E3A8A&locale=es" alt="Racha de contribuciones" width="100%"/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frayderMM/frayderMM/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/frayderMM/frayderMM/output/github-snake.svg"/>
-  <img alt="Serpiente recorriendo el gráfico de contribuciones" src="https://raw.githubusercontent.com/frayderMM/frayderMM/output/github-snake-dark.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/generated/github-snake.svg"/>
+  <img alt="Serpiente recorriendo el gráfico de contribuciones" src="./assets/generated/github-snake-dark.svg" width="100%"/>
 </picture>
 
 <br/><br/>
