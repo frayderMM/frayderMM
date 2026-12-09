@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="RAG ESAN Chatbot">
+<defs>
+  <clipPath id="c"><rect width="600" height="300" rx="18"/></clipPath>
+  <linearGradient id="shade" x1="0" x2="1"><stop offset="0" stop-color="#020617" stop-opacity=".95"/><stop offset=".55" stop-color="#020617" stop-opacity=".55"/><stop offset="1" stop-color="#020617" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#3b82f6" stroke-opacity=".08"/></pattern>
+  <style>
+    .pulse { animation: pulse 2s ease-in-out infinite; } @keyframes pulse { 50% { opacity: .3; } }
+    .scan { animation: scan 3s linear infinite; } @keyframes scan { from { transform: translateY(0); } to { transform: translateY(167px); } }
+    .wave { stroke-dasharray: 520; animation: wave 4s ease-in-out infinite; } @keyframes wave { 0% { stroke-dashoffset: 520; } 60%,100% { stroke-dashoffset: 0; } }
+    .pipe { stroke-dasharray: 6 6; animation: pipe 1s linear infinite; } @keyframes pipe { to { stroke-dashoffset: -12; } }
+    .drop { animation: drop 2.5s ease-in infinite; } @keyframes drop { 0% { transform: translateY(-20px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(30px); opacity: 0; } }
+    .tw { animation: tw 3s ease-in-out infinite; } @keyframes tw { 50% { opacity: .35; } }
+    .ray { animation: pipe 1s linear infinite; }
+  </style>
+</defs>
+<g clip-path="url(#c)"><rect width="600" height="300" fill="#020617"/><rect width="600" height="300" fill="url(#grid)"/><rect x="470" y="70" width="86" height="110" rx="8" fill="#0b1530" stroke="#3b82f6" stroke-opacity=".8"/><rect x="484" y="84" width="86" height="110" rx="8" fill="#0b1530" stroke="#3b82f6" stroke-opacity=".8"/><rect x="498" y="98" width="86" height="110" rx="8" fill="#0b1530" stroke="#3b82f6" stroke-opacity=".8"/><rect x="510" y="116" width="50" height="5" rx="2" fill="#93c5fd" opacity=".6"/><rect x="510" y="130" width="42" height="5" rx="2" fill="#93c5fd" opacity=".6"/><rect x="510" y="144" width="34" height="5" rx="2" fill="#93c5fd" opacity=".6"/><rect x="510" y="158" width="26" height="5" rx="2" fill="#93c5fd" opacity=".6"/><path d="M370 110 h70 a12 12 0 0 1 12 12 v34 a12 12 0 0 1 -12 12 h-46 l-14 14 v-14 h-10 a12 12 0 0 1 -12 -12 v-34 a12 12 0 0 1 12 -12z" fill="#3b82f6" opacity=".9"/><circle cx="390" cy="139" r="4" fill="#e0f2fe"/><circle cx="405" cy="139" r="4" fill="#e0f2fe"/><circle cx="420" cy="139" r="4" fill="#e0f2fe"/><path class="ray" d="M452 130 L512 120" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="4 5"/></g>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="none" stroke="#3b82f6" stroke-opacity=".6"/>
+<text x="32" y="64" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="800" fill="#ffffff">RAG ESAN Chatbot</text>
+<text x="32" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#93c5fd"><tspan x="32" dy="0">Asistente con LLM que responde</tspan><tspan x="32" dy="22">desde documentos de ESAN.</tspan></text>
+<g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12"><rect x="32" y="238" width="41" height="28" rx="14" fill="#020617" fill-opacity=".8" stroke="#3b82f6" stroke-opacity=".8"/><text x="52" y="257" text-anchor="middle" fill="#38bdf8">LLM</text><rect x="83" y="238" width="41" height="28" rx="14" fill="#020617" fill-opacity=".8" stroke="#3b82f6" stroke-opacity=".8"/><text x="103" y="257" text-anchor="middle" fill="#38bdf8">RAG</text><rect x="133" y="238" width="41" height="28" rx="14" fill="#020617" fill-opacity=".8" stroke="#3b82f6" stroke-opacity=".8"/><text x="154" y="257" text-anchor="middle" fill="#38bdf8">NLP</text></g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="MIS DATOS EN GITHUB">
+<defs>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="0.6" stop-color="#38bdf8"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+  <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#93c5fd"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .draw { stroke-dasharray: 1200; animation: draw 5s ease-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 1200; } 40%,100% { stroke-dashoffset: 0; } }
+    .dot { animation: run 5s ease-out infinite; }
+    @keyframes run { 0% { transform: translateX(0); opacity: 1; } 40% { transform: translateX(1180px); opacity: 1; } 41%,100% { opacity: 0; } }
+    .blink { animation: blink 1.2s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+</defs>
+<text x="4" y="46" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#3b82f6">// 05</text>
+<text x="70" y="50" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" letter-spacing="3" fill="url(#t)">MIS DATOS EN GITHUB</text>
+<text x="1196" y="46" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#64748b">github.stats()<tspan class="blink" fill="#38bdf8"> _</tspan></text>
+<path class="draw" d="M4 74 H1196" stroke="url(#g)" stroke-width="2" fill="none"/>
+<circle class="dot" cx="8" cy="74" r="4" fill="#e0f2fe" filter="url(#glow)"/>
+</svg>

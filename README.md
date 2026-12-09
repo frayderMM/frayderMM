@@ -1,122 +1,87 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Frayder Meza Morveli — Data Analyst & Software Engineer" width="100%"/>
+<img src="./assets/banner.svg" alt="Frayder Meza Morveli — Data Scientist" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=39FF88&center=true&vCenter=true&width=640&lines=Hola%2C+soy+Frayder+%F0%9F%91%8B;Convierto+datos+en+decisiones+%F0%9F%93%8A;SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+Spark;Machine+Learning+%26+Data+Engineering;Desde+Lima%2C+Per%C3%BA+%F0%9F%87%B5%F0%9F%87%AA" alt="Typing SVG"/>
-</a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Convierto+datos+en+decisiones;EDA+%C2%B7+Machine+Learning+%C2%B7+Deep+Learning;NLP+%C2%B7+Computer+Vision+%C2%B7+LLMs;Desde+Lima%2C+Per%C3%BA" alt="Convierto datos en decisiones"/></a>
 
-<p>
-  <a href="https://portfoliomezafrayder.netlify.app/"><img src="https://img.shields.io/badge/Portafolio-0D1117?style=for-the-badge&logo=netlify&logoColor=39FF88" alt="Portafolio"/></a>
-  <a href="https://www.linkedin.com/in/frayder/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=39FF88" alt="LinkedIn"/></a>
-  <a href="https://x.com/FrayderMeza"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=39FF88" alt="X"/></a>
-  <img src="https://komarev.com/ghpvc/?username=frayderMM&label=Visitas&color=39ff88&style=for-the-badge" alt="Visitas"/>
-</p>
+<br/>
 
-</div>
+<a href="https://portfoliomezafrayder.netlify.app/"><img src="https://img.shields.io/badge/Portafolio-020617?style=for-the-badge&logo=netlify&logoColor=38BDF8" alt="Portafolio"/></a>
+<a href="https://www.linkedin.com/in/frayder/"><img src="https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+<a href="https://x.com/FrayderMeza"><img src="https://img.shields.io/badge/X-020617?style=for-the-badge&logo=x&logoColor=38BDF8" alt="X"/></a>
+<img src="https://komarev.com/ghpvc/?username=frayderMM&label=Visitas&color=3b82f6&style=for-the-badge" alt="Visitas"/>
 
----
+<br/><br/>
 
-## `// 01` &nbsp;Sobre mí
+<img src="./assets/h-01.svg" alt="01 Sobre mí" width="100%"/>
 
-```python
-import pandas as pd
+<img src="./assets/img/eda.webp" alt="Explorando clusters de datos" width="38%"/>
+<img src="./assets/about.svg" alt="Sobre mí" width="60%"/>
 
-frayder = pd.Series({
-    "rol":        "Data Analyst & Software Engineer",
-    "base":       "Lima, Perú 🇵🇪",
-    "enfoque":    ["Análisis de datos", "Data Engineering", "Machine Learning", "BI"],
-    "ahora":      "Migración de sistemas a Oracle Database",
-    "aprendiendo":["PySpark", "Arquitectura Medallion", "MLOps"],
-    "lema":       "Si no se puede medir, no se puede mejorar.",
-})
-```
+<br/><br/>
 
-## `// 02` &nbsp;Cómo trabajo con datos
+<img src="./assets/h-02.svg" alt="02 Machine Learning" width="100%"/>
 
-```mermaid
-%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#06131a','primaryBorderColor':'#39ff88','primaryTextColor':'#d9fbe7','lineColor':'#22d3ee','fontFamily':'monospace'}}}%%
-flowchart LR
-    A[(Fuentes<br/>SQL · APIs · CSV)] -->|ETL / Web Scraping| B[Bronze<br/>datos crudos]
-    B -->|limpieza| C[Silver<br/>datos limpios]
-    C -->|modelado| D[Gold<br/>tablas de negocio]
-    D --> E[📊 Dashboards<br/>Power BI · Streamlit]
-    D --> F[🤖 Modelos ML<br/>PyTorch · scikit-learn]
-    F --> G[💡 Decisiones]
-    E --> G
-```
+<img src="./assets/skills.svg" alt="Habilidades" width="60%"/>
+<img src="./assets/img/ml.webp" alt="Red neuronal" width="38%"/>
 
-## `// 03` &nbsp;Stack de datos
+<br/>
 
-<div align="center">
+<img src="https://img.shields.io/badge/Python-020617?style=flat-square&logo=python&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/pandas-020617?style=flat-square&logo=pandas&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/NumPy-020617?style=flat-square&logo=numpy&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/scikit--learn-020617?style=flat-square&logo=scikitlearn&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/PyTorch-020617?style=flat-square&logo=pytorch&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Jupyter-020617?style=flat-square&logo=jupyter&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Power_BI-020617?style=flat-square&logo=powerbi&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/SQL_Server-020617?style=flat-square&logo=microsoftsqlserver&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Oracle-020617?style=flat-square&logo=oracle&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/PostgreSQL-020617?style=flat-square&logo=postgresql&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Spark-020617?style=flat-square&logo=apachespark&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Streamlit-020617?style=flat-square&logo=streamlit&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Hugging_Face-020617?style=flat-square&logo=huggingface&logoColor=38BDF8"/>
 
-**Análisis & Visualización**<br/>
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB"/>
-<img src="https://img.shields.io/badge/pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=E70488"/>
-<img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=4DABCF"/>
-<img src="https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=F37626"/>
-<img src="https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=F2C811"/>
-<img src="https://img.shields.io/badge/Excel_VBA-0D1117?style=for-the-badge&logo=microsoftexcel&logoColor=217346"/>
-<img src="https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B"/>
-<img src="https://img.shields.io/badge/Julia-0D1117?style=for-the-badge&logo=julia&logoColor=9558B2"/>
+<br/><br/>
 
-**Bases de datos & Data Engineering**<br/>
-<img src="https://img.shields.io/badge/SQL_Server-0D1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927"/>
-<img src="https://img.shields.io/badge/Oracle-0D1117?style=for-the-badge&logo=oracle&logoColor=F80000"/>
-<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
-<img src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248"/>
-<img src="https://img.shields.io/badge/Apache_Spark-0D1117?style=for-the-badge&logo=apachespark&logoColor=E25A1C"/>
-<img src="https://img.shields.io/badge/Delta_Lake-0D1117?style=for-the-badge&logo=delta&logoColor=00ADD4"/>
+<img src="./assets/h-03.svg" alt="03 Pipeline de datos" width="100%"/>
 
-**Machine Learning & IA**<br/>
-<img src="https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C"/>
-<img src="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E"/>
-<img src="https://img.shields.io/badge/H2O-0D1117?style=for-the-badge&logo=h2o&logoColor=FFE500"/>
-<img src="https://img.shields.io/badge/YOLOv8-0D1117?style=for-the-badge&logo=yolo&logoColor=00FFFF"/>
-<img src="https://img.shields.io/badge/NLP-0D1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/>
-<img src="https://img.shields.io/badge/SHAP_(XAI)-0D1117?style=for-the-badge&logo=python&logoColor=39FF88"/>
+<img src="./assets/img/pipeline.webp" alt="Datos fluyendo de crudos a ordenados" width="100%"/>
+<img src="./assets/pipeline.svg" alt="Fuentes, Bronze, Silver, Gold, Modelos, Insights" width="100%"/>
 
-**Desarrollo & Cloud**<br/>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,fastapi,flask,vue,react,kotlin,aws,docker,linux,git,githubactions&theme=dark" alt="Desarrollo y cloud"/>
+<br/><br/>
 
-</div>
+<img src="./assets/h-04.svg" alt="04 Proyectos" width="100%"/>
 
-## `// 04` &nbsp;Proyectos de datos
+<a href="https://github.com/frayderMM/ethereum-price-forecasting-ml"><img src="./assets/p-ethereum.svg" alt="Ethereum Forecast" width="49%"/></a>
+<a href="https://github.com/frayderMM/proyectoINEN-clasificaciondemamorgrafias"><img src="./assets/p-inen.svg" alt="Mamografías INEN" width="49%"/></a>
+<a href="https://github.com/frayderMM/erg-tea"><img src="./assets/p-erg-tea.svg" alt="ERG-TEA" width="49%"/></a>
+<a href="https://github.com/frayderMM/datathonSunass"><img src="./assets/p-sunass.svg" alt="Datathon SUNASS" width="49%"/></a>
+<a href="https://github.com/frayderMM/politica-x-2026"><img src="./assets/p-politica.svg" alt="Política en X 2026" width="49%"/></a>
+<a href="https://github.com/frayderMM/RAG-ESAN_chatbot"><img src="./assets/p-rag.svg" alt="RAG ESAN Chatbot" width="49%"/></a>
 
-<div align="center">
+<br/><br/>
 
-<a href="https://github.com/frayderMM/ethereum-price-forecasting-ml"><img src="https://github-readme-stats.vercel.app/api/pin/?username=frayderMM&repo=ethereum-price-forecasting-ml&theme=github_dark&title_color=39ff88&icon_color=22d3ee&border_color=1f3d2b&bg_color=07140d" alt="Ethereum forecasting"/></a>
-<a href="https://github.com/frayderMM/datathonSunass"><img src="https://github-readme-stats.vercel.app/api/pin/?username=frayderMM&repo=datathonSunass&theme=github_dark&title_color=39ff88&icon_color=22d3ee&border_color=1f3d2b&bg_color=07140d" alt="Datathon SUNASS"/></a>
-<a href="https://github.com/frayderMM/proyecto-analitica-web-topicos-postura-politica"><img src="https://github-readme-stats.vercel.app/api/pin/?username=frayderMM&repo=proyecto-analitica-web-topicos-postura-politica&theme=github_dark&title_color=39ff88&icon_color=22d3ee&border_color=1f3d2b&bg_color=07140d" alt="Analítica política"/></a>
-<a href="https://github.com/frayderMM/erg-tea"><img src="https://github-readme-stats.vercel.app/api/pin/?username=frayderMM&repo=erg-tea&theme=github_dark&title_color=39ff88&icon_color=22d3ee&border_color=1f3d2b&bg_color=07140d" alt="ERG-TEA"/></a>
-<a href="https://github.com/frayderMM/proyectoINEN-clasificaciondemamorgrafias"><img src="https://github-readme-stats.vercel.app/api/pin/?username=frayderMM&repo=proyectoINEN-clasificaciondemamorgrafias&theme=github_dark&title_color=39ff88&icon_color=22d3ee&border_color=1f3d2b&bg_color=07140d" alt="INEN mamografías"/></a>
-<a href="https://github.com/frayderMM/politica-x-2026"><img src="https://github-readme-stats.vercel.app/api/pin/?username=frayderMM&repo=politica-x-2026&theme=github_dark&title_color=39ff88&icon_color=22d3ee&border_color=1f3d2b&bg_color=07140d" alt="Política X 2026"/></a>
+<img src="./assets/h-05.svg" alt="05 Mis datos en GitHub" width="100%"/>
 
-</div>
+<img src="./assets/img/dashboard.webp" alt="Dashboard holográfico" width="100%"/>
 
-## `// 05` &nbsp;Mis datos en GitHub
+<img src="https://raw.githubusercontent.com/frayderMM/frayderMM/output/stats.svg" alt="Estadísticas de GitHub" width="49%"/>
+<img src="https://raw.githubusercontent.com/frayderMM/frayderMM/output/langs.svg" alt="Lenguajes más usados" width="49%"/>
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/frayderMM/frayderMM/output/activity.svg" alt="Contribuciones por semana y por día" width="100%"/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=frayderMM&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&title_color=39ff88&icon_color=22d3ee&text_color=d9fbe7&bg_color=07140d&border_color=1f3d2b&locale=es" height="170" alt="Estadísticas"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frayderMM&layout=compact&langs_count=8&theme=github_dark&title_color=39ff88&text_color=d9fbe7&bg_color=07140d&border_color=1f3d2b&locale=es" height="170" alt="Lenguajes más usados"/>
-
-<img src="https://streak-stats.demolab.com?user=frayderMM&theme=dark&background=07140D&border=1F3D2B&ring=39FF88&fire=39FF88&currStreakLabel=39FF88&sideLabels=D9FBE7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8FB8A0&locale=es" alt="Racha de contribuciones" width="100%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=frayderMM&bg_color=07140d&color=d9fbe7&line=39ff88&point=22d3ee&area=true&area_color=39ff88&hide_border=true&custom_title=Serie%20de%20tiempo%3A%20contribuciones%20(31%20d%C3%ADas)" alt="Serie de tiempo de contribuciones" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=frayderMM&background=020617&border=1E3A8A&ring=3B82F6&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E0F2FE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=93C5FD&stroke=1E3A8A&locale=es" alt="Racha de contribuciones" width="100%"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frayderMM/frayderMM/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/frayderMM/frayderMM/output/github-snake.svg"/>
-  <img alt="Serpiente recorriendo el gráfico de contribuciones" src="https://raw.githubusercontent.com/frayderMM/frayderMM/output/github-snake-dark.svg"/>
+  <img alt="Serpiente recorriendo el gráfico de contribuciones" src="https://raw.githubusercontent.com/frayderMM/frayderMM/output/github-snake-dark.svg" width="100%"/>
 </picture>
 
-</div>
+<br/><br/>
 
----
+<img src="./assets/img/footer.webp" alt="Mirando un cielo de datos desde la luna" width="100%"/>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39ff88,100:22d3ee&height=110&section=footer" width="100%" alt=""/>
-  <sub>¿Tienes datos y preguntas? Hablemos por <a href="https://www.linkedin.com/in/frayder/">LinkedIn</a> o visita mi <a href="https://portfoliomezafrayder.netlify.app/">portafolio</a>.</sub>
+<sub>¿Tienes datos y preguntas? Hablemos en <a href="https://www.linkedin.com/in/frayder/">LinkedIn</a> · <a href="https://portfoliomezafrayder.netlify.app/">portafolio</a></sub>
+
 </div>

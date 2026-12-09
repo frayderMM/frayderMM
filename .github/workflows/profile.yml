@@ -1,4 +1,4 @@
-name: Generar serpiente de contribuciones
+name: Actualizar gráficos del perfil
 
 on:
   schedule:
@@ -15,13 +15,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar gráficos con mis datos de GitHub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/github_stats.py "${{ github.repository_owner }}" dist
+
       - name: Generar SVGs de la serpiente
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#39ff88&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+            dist/github-snake.svg?color_snake=#1d4ed8&color_dots=#ebedf0,#bfdbfe,#60a5fa,#2563eb,#1e3a8a
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#38bdf8&color_dots=#0b1530,#1e3a8a,#1d4ed8,#3b82f6,#38bdf8
 
       - name: Publicar en la rama output
         uses: crazy-max/ghaction-github-pages@v4
