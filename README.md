@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Frayder Meza Morveli — Data Scientist" width="100%"/>
+<img src="./assets/img/banner.webp" alt="Frayder Meza Morveli — Data Scientist" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Convierto+datos+en+decisiones;EDA+%C2%B7+Machine+Learning+%C2%B7+Deep+Learning;NLP+%C2%B7+Computer+Vision+%C2%B7+LLMs;Desde+Lima%2C+Per%C3%BA" alt="Convierto datos en decisiones"/></a>
 
