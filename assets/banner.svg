@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Frayder Meza Morveli — Data Analyst &amp; Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030806"/>
+      <stop offset="1" stop-color="#06131a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39ff88"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="barFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39ff88" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#39ff88" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#39ff88" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#39ff88" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22d3ee" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <mask id="crescent">
+      <circle cx="600" cy="84" r="40" fill="#fff"/>
+      <circle cx="619" cy="72" r="35" fill="#000"/>
+    </mask>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .blink { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .pulse { animation: pulse 4s ease-in-out infinite; transform-origin: 600px 84px; }
+      @keyframes pulse { 0%,100% { opacity: .5; transform: scale(1); } 50% { opacity: 1; transform: scale(1.08); } }
+      .bar { transform-box: fill-box; transform-origin: 50% 100%; animation: grow 6s ease-out infinite; }
+      @keyframes grow { 0% { transform: scaleY(0.05); } 30%,100% { transform: scaleY(1); } }
+      .b1 { animation-delay: .05s; } .b2 { animation-delay: .1s; } .b3 { animation-delay: .2s; } .b4 { animation-delay: .3s; }
+      .b5 { animation-delay: .4s; } .b6 { animation-delay: .5s; } .b7 { animation-delay: .6s; }
+      .draw { stroke-dasharray: 420; animation: draw 6s ease-in-out infinite; }
+      @keyframes draw { 0% { stroke-dashoffset: 420; } 45%,100% { stroke-dashoffset: 0; } }
+      .bgline { stroke-dasharray: 1400; animation: bgdraw 10s linear infinite; }
+      @keyframes bgdraw { 0% { stroke-dashoffset: 1400; } 70%,100% { stroke-dashoffset: 0; } }
+      .dot { animation: tw 4s ease-in-out infinite; }
+      .d2 { animation-delay: 1s; } .d3 { animation-delay: 2s; } .d4 { animation-delay: 3s; }
+      @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: .7; } }
+    </style>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+
+  <!-- background trend (time series) -->
+  <path d="M0 380 L80 368 L160 374 L240 350 L320 358 L400 330 L480 342 L560 318 L640 326 L720 296 L800 308 L880 280 L960 290 L1040 262 L1120 270 L1200 244 L1200 420 L0 420 Z" fill="url(#areaFill)"/>
+  <path class="bgline" d="M0 380 L80 368 L160 374 L240 350 L320 358 L400 330 L480 342 L560 318 L640 326 L720 296 L800 308 L880 280 L960 290 L1040 262 L1120 270 L1200 244" fill="none" stroke="#39ff88" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- scatter (clusters) -->
+  <g fill="#22d3ee">
+    <circle class="dot" cx="120" cy="50" r="2.5"/><circle class="dot d2" cx="138" cy="62" r="2"/><circle class="dot d3" cx="104" cy="70" r="2.2"/><circle class="dot d4" cx="150" cy="44" r="1.8"/>
+    <circle class="dot d2" cx="380" cy="40" r="2.2"/><circle class="dot d3" cx="400" cy="58" r="2"/><circle class="dot" cx="364" cy="60" r="1.8"/>
+  </g>
+  <g fill="#39ff88">
+    <circle class="dot d3" cx="820" cy="46" r="2.2"/><circle class="dot" cx="842" cy="34" r="2"/><circle class="dot d2" cx="806" cy="62" r="1.8"/>
+    <circle class="dot d4" cx="1060" cy="56" r="2.4"/><circle class="dot d2" cx="1082" cy="70" r="2"/><circle class="dot" cx="1046" cy="40" r="1.8"/><circle class="dot d3" cx="1100" cy="48" r="2"/>
+  </g>
+
+  <!-- moon (isologo) -->
+  <circle class="pulse" cx="600" cy="84" r="80" fill="url(#moonGlow)"/>
+  <rect x="550" y="40" width="100" height="90" fill="url(#accent)" mask="url(#crescent)"/>
+
+  <!-- name -->
+  <text x="600" y="186" text-anchor="middle" class="sans" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="1">FRAYDER MEZA MORVELI</text>
+  <rect x="400" y="206" width="400" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="600" y="244" text-anchor="middle" class="mono" font-size="17" fill="#39ff88" letter-spacing="4">DATA ANALYST &amp; SOFTWARE ENGINEER</text>
+  <text x="600" y="276" text-anchor="middle" class="mono" font-size="14" fill="#8fb8c0">Python · SQL · Power BI · Spark · Machine Learning</text>
+
+  <!-- left: notebook -->
+  <g transform="translate(36 110)">
+    <rect width="262" height="186" rx="10" fill="#020605" stroke="#39ff88" stroke-opacity="0.45"/>
+    <circle cx="18" cy="16" r="4.5" fill="#ff5f57"/>
+    <circle cx="34" cy="16" r="4.5" fill="#febc2e"/>
+    <circle cx="50" cy="16" r="4.5" fill="#28c840"/>
+    <text x="246" y="20" text-anchor="end" class="mono" font-size="11" fill="#5f7f74">analisis.ipynb</text>
+    <g class="mono" font-size="12">
+      <text x="14" y="50"><tspan fill="#39ff88">In [1]:</tspan><tspan fill="#d9fbe7"> df = pd.read_sql(q)</tspan></text>
+      <text x="14" y="72"><tspan fill="#39ff88">In [2]:</tspan><tspan fill="#d9fbe7"> df.shape</tspan></text>
+      <text x="14" y="92"><tspan fill="#f59e0b">Out[2]:</tspan><tspan fill="#8fb8c0"> (128450, 24)</tspan></text>
+      <text x="14" y="114"><tspan fill="#39ff88">In [3]:</tspan><tspan fill="#d9fbe7"> model.fit(X, y)</tspan></text>
+      <text x="14" y="136"><tspan fill="#39ff88">In [4]:</tspan><tspan fill="#d9fbe7"> model.score(X_t, y_t)</tspan></text>
+      <text x="14" y="156"><tspan fill="#f59e0b">Out[4]:</tspan><tspan fill="#8fb8c0"> 0.947</tspan></text>
+      <text x="14" y="176"><tspan fill="#39ff88">In [5]:</tspan><tspan class="blink" fill="#39ff88"> █</tspan></text>
+    </g>
+  </g>
+
+  <!-- right: dashboard -->
+  <g transform="translate(902 110)">
+    <rect width="262" height="186" rx="10" fill="#020605" stroke="#22d3ee" stroke-opacity="0.45"/>
+    <circle cx="18" cy="16" r="4.5" fill="#ff5f57"/>
+    <circle cx="34" cy="16" r="4.5" fill="#febc2e"/>
+    <circle cx="50" cy="16" r="4.5" fill="#28c840"/>
+    <text x="246" y="20" text-anchor="end" class="mono" font-size="11" fill="#5f7f74">dashboard.pbix</text>
+    <g class="mono">
+      <text x="16" y="50" font-size="10" fill="#5f7f74">VENTAS</text>
+      <text x="16" y="68" font-size="15" font-weight="700" fill="#ffffff">S/ 1.2M</text>
+      <text x="100" y="50" font-size="10" fill="#5f7f74">CRECIM.</text>
+      <text x="100" y="68" font-size="15" font-weight="700" fill="#39ff88">▲ 18%</text>
+      <text x="180" y="50" font-size="10" fill="#5f7f74">PRECISIÓN</text>
+      <text x="180" y="68" font-size="15" font-weight="700" fill="#22d3ee">94.7%</text>
+    </g>
+    <path d="M16 170 H246" stroke="#22d3ee" stroke-opacity="0.25"/>
+    <path d="M16 140 H246 M16 110 H246" stroke="#22d3ee" stroke-opacity="0.08"/>
+    <rect class="bar b1" x="26"  y="146" width="20" height="24" rx="3" fill="url(#barFill)"/>
+    <rect class="bar b2" x="58"  y="134" width="20" height="36" rx="3" fill="url(#barFill)"/>
+    <rect class="bar b3" x="90"  y="140" width="20" height="30" rx="3" fill="url(#barFill)"/>
+    <rect class="bar b4" x="122" y="120" width="20" height="50" rx="3" fill="url(#barFill)"/>
+    <rect class="bar b5" x="154" y="128" width="20" height="42" rx="3" fill="url(#barFill)"/>
+    <rect class="bar b6" x="186" y="104" width="20" height="66" rx="3" fill="url(#barFill)"/>
+    <rect class="bar b7" x="218" y="96"  width="20" height="74" rx="3" fill="url(#barFill)"/>
+    <polyline class="draw" points="36,138 68,126 100,130 132,110 164,116 196,94 228,84" fill="none" stroke="#39ff88" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="228" cy="84" r="3.5" fill="#39ff88"/>
+  </g>
+
+  <!-- chips -->
+  <g class="mono" font-size="13" text-anchor="middle">
+    <g transform="translate(228 346)">
+      <rect x="-76" y="-18" width="152" height="34" rx="17" fill="#04110c" stroke="#39ff88" stroke-opacity="0.5"/>
+      <text y="4" fill="#39ff88">Data Analysis</text>
+    </g>
+    <g transform="translate(414 346)">
+      <rect x="-82" y="-18" width="164" height="34" rx="17" fill="#04110c" stroke="#39ff88" stroke-opacity="0.5"/>
+      <text y="4" fill="#39ff88">Data Engineering</text>
+    </g>
+    <g transform="translate(600 346)">
+      <rect x="-82" y="-18" width="164" height="34" rx="17" fill="#04110c" stroke="#2fe9b8" stroke-opacity="0.5"/>
+      <text y="4" fill="#2fe9b8">Machine Learning</text>
+    </g>
+    <g transform="translate(786 346)">
+      <rect x="-82" y="-18" width="164" height="34" rx="17" fill="#04110c" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text y="4" fill="#22d3ee">BI &amp; Dashboards</text>
+    </g>
+    <g transform="translate(972 346)">
+      <rect x="-76" y="-18" width="152" height="34" rx="17" fill="#04110c" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text y="4" fill="#22d3ee">Big Data</text>
+    </g>
+  </g>
+
+  <rect x="0" y="414" width="1200" height="6" fill="url(#accent)" opacity="0.8"/>
+</svg>
